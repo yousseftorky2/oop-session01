@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OneDrive\\Desktop\\Assignment OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|d:\\onedrive\\desktop\\assignment oop\\assignment oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|solutionrelative:assignment oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|d:\\onedrive\\desktop\\assignment oop\\assignment oop\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|solutionrelative:assignment oop\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|d:\\onedrive\\desktop\\assignment oop\\assignment oop\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|solutionrelative:assignment oop\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|d:\\onedrive\\desktop\\assignment oop\\assignment oop\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFCABB86-2D64-146B-4395-45F2CB3AEE5A}|Assignment OOP\\Assignment OOP.csproj|solutionrelative:assignment oop\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\Shipment.cs",
+              "RelativeDocumentMoniker": "Assignment OOP\\Shipment.cs",
+              "ToolTip": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\Shipment.cs",
+              "RelativeToolTip": "Assignment OOP\\Shipment.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwF4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:58:10.716Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "Assignment OOP\\DeliveryCenter.cs",
+              "ToolTip": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\DeliveryCenter.cs",
+              "RelativeToolTip": "Assignment OOP\\DeliveryCenter.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:58:10.033Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "Assignment OOP\\DeliveryAddress.cs",
+              "ToolTip": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\DeliveryAddress.cs",
+              "RelativeToolTip": "Assignment OOP\\DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:58:08.402Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment OOP\\Program.cs",
+              "ToolTip": "D:\\OneDrive\\Desktop\\Assignment OOP\\Assignment OOP\\Program.cs",
+              "RelativeToolTip": "Assignment OOP\\Program.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAgwBcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:56:50.749Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

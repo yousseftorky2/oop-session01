@@ -1,0 +1,16 @@
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\bin\Debug\net10.0\Assignment OOP.exe
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\bin\Debug\net10.0\Assignment OOP.deps.json
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\bin\Debug\net10.0\Assignment OOP.runtimeconfig.json
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\bin\Debug\net10.0\Assignment OOP.runtimeconfig.dev.json
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\bin\Debug\net10.0\Assignment OOP.dll
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\bin\Debug\net10.0\Assignment OOP.pdb
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.AssemblyInfoInputs.cache
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.AssemblyInfo.cs
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.csproj.CoreCompileInputs.cache
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.dll
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\refint\Assignment OOP.dll
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.pdb
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignment OOP.genruntimeconfig.cache
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\ref\Assignment OOP.dll
+D:\OneDrive\Desktop\Assignment OOP\Assignment OOP\obj\Debug\net10.0\Assignme.937BF797.Up2Date
